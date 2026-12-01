@@ -1,3 +1,5 @@
+supervisor: Dr. ShuhaidaS
+
 # HydroPulse — Hydropower Bearing Vibration Forecasting
 
 **FYP source code and datasets** for *Predictive Maintenance of Hydropower Plant Bearings Through Machine Learning-Based Vibration Forecasting*. HydroPulse is a **simulation-based research prototype**, not a production plant maintenance or SCADA system.
